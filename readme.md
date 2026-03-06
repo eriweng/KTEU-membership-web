@@ -1,5 +1,4 @@
-# KTEU Shopify Store Theme 🚀
-
+# KTEU Shopify Store Theme (開發中)🚀
 這是 KTEU Shopify 商店的客製化主題開發專案。本專案結合了 **Shopify CLI** 開發流程與 **GitHub 整合模式**，並串接了 **Lantern Quiz** 與 **Google Sheets** 資料自動化。
 
 ## 🛠 開發環境設定
